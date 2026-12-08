@@ -1,6 +1,6 @@
 ### Hongyu Luo (罗宏宇, Leon)
 
-First-year Ph.D. student in Computer Science and Engineering at The Hong Kong University of Science and Technology (HKUST), in the [KnowComp](https://github.com/HKUST-KnowComp) group advised by [Prof. Yangqiu Song](https://www.cse.ust.hk/~yqsong/).
+First-year Ph.D. student in Computer Science and Engineering (CSE) at The Hong Kong University of Science and Technology (HKUST), in the [KnowComp](https://github.com/HKUST-KnowComp) group advised by [Prof. Yangqiu Song](https://www.cse.ust.hk/~yqsong/).
 
 My research focuses on foundation models, particularly open-ended and creative intelligence and structured memory and verifiable reasoning.
 
